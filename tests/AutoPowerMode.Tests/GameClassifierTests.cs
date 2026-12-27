@@ -71,6 +71,7 @@ namespace AutoPowerMode.Tests
         [InlineData("EpicWebHelper.exe")]
         [InlineData("EACefSubProcess.exe")]
         [InlineData("RiotClientElectron.exe")]
+        [InlineData("Riot Client.exe")]
         [InlineData("LeagueClientUxRender.exe")]
         [InlineData("GameUpdater.exe")]
         [InlineData("SetupInstaller.exe")]

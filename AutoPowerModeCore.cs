@@ -178,7 +178,7 @@ namespace AutoPowerMode
     {
         public static readonly string[] IgnoredSubstrings = {
             "crashhandler", "crashreport", "webhelper", "cefsubprocess",
-            "riotclient", "leagueclient", "updater", "installer", "vcredist",
+            "riotclient", "riot client", "leagueclient", "updater", "installer", "vcredist",
             "dxsetup", "unins0", "anticheat", "beservice", "easyanticheat"
         };
 
