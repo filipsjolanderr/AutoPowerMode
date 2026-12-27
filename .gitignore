@@ -1,0 +1,18 @@
+# Build artifacts
+bin/
+obj/
+publish_tmp/
+*.exe
+*.dll
+*.pdb
+
+# Local user config & logs
+config.txt
+*.log
+
+# IDE / Editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo

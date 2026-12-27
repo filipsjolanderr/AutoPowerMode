@@ -1,0 +1,57 @@
+# AutoPowerMode Configuration Example
+# Copy this file to config.txt next to AutoPowerMode.exe and customize for your PC.
+#
+# In addition to [GameFolders] and [GameExes], AutoPowerMode automatically detects
+# games tracked in Windows GameConfigStore and apps set to High Performance GPU
+# (GpuPreference=2) in Windows Graphics Settings (unless listed in [IgnoreExes]).
+
+[DisplayRefresh]
+# Automatically lowers refresh rates on desktop for lower GPU/SoC idle power,
+# and restores full refresh rates when a game launches.
+Enabled=true
+PrimaryIdleHz=144
+PrimaryGamingHz=280
+SecondaryIdleHz=120
+SecondaryGamingHz=360
+
+[GameFolders]
+C:\Program Files (x86)\Steam\steamapps\common
+C:\Program Files\Epic Games
+C:\Riot Games
+C:\XboxGames
+C:\Program Files\EA Games
+C:\Games
+
+[GameExes]
+cs2.exe
+FortniteClient-Win64-Shipping.exe
+League of Legends.exe
+VALORANT-Win64-Shipping.exe
+Cyberpunk2077.exe
+eldenring.exe
+RDR2.exe
+
+[IgnoreExes]
+# Launchers, overlays, browsers & desktop utilities (keep these in Efficiency mode)
+steam.exe
+steamwebhelper.exe
+EpicGamesLauncher.exe
+RiotClientServices.exe
+RiotClientCrashHandler.exe
+RiotClientUx.exe
+RiotClientUxRender.exe
+RiotClientElectron.exe
+LeagueClient.exe
+LeagueClientUx.exe
+LeagueClientUxRender.exe
+LeagueCrashHandler64.exe
+EADesktop.exe
+EABackgroundService.exe
+GalaxyClient.exe
+Discord.exe
+Spotify.exe
+explorer.exe
+chrome.exe
+msedge.exe
+firefox.exe
+zen.exe

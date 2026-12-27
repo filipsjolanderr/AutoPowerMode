@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AutoPowerMode.csproj" />
+  <Project Path="tests/AutoPowerMode.Tests/AutoPowerMode.Tests.csproj" />
+</Solution>
